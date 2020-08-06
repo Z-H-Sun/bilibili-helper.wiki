@@ -1,8 +1,13 @@
 # 目录
+- [下载地址](#下载地址)
 - [功能列表](#功能列表)
 - [使用方法](#使用方法)
 - [已知bug](#已知bug)
 - [常见问题](#常见问题)
+# 下载地址
+https://github.com/yujincheng08/BiliRoaming/releases/latest
+
+https://repo.xposed.info/module/me.iacn.biliroaming
 # 功能列表
 - 解除B站番剧区域限制
 - 港澳台CDN加速
