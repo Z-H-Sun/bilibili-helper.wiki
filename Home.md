@@ -92,7 +92,7 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
 - 看不掉自定义主题颜色的选项？
     - 从【我的】页面右上角的【调色盘】图标进入。其他入口不一定会有自定义颜色的选项。
 - 在安卓7上加载失败？
-    - 安卓7特有bug，有概率加载播放地址失败。请多刷新几次。
+    - 安卓7[特有bug](https://stackoverflow.com/questions/39133437/sslhandshakeexception-handshake-failed-on-android-n-7-0)，有概率加载播放地址失败。请多刷新几次。
 - Play版直播不能添加？
     - 请用最后一个支持直播的版本2.7.0。
 - 不支持更换启动屏？
@@ -101,6 +101,8 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
     - 海外番剧不能免流，其他番剧和视频能正常免流。
 - 如何自建CDN
     - 用Nginx或者Squid反代`upos-hz-mirrorakam.akamaized.net`
+- Xpatch版闪退
+    - 换其他版本的Xpatch试试（如用64位版闪退就用32位版）。
 - 能不能加个某某某功能？
     - 你自己写好发个Pull Request就什么都有了。
 - 发现Bug，怎么解决
