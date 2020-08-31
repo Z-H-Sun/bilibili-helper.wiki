@@ -103,6 +103,8 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
     - 用Nginx或者Squid反代`upos-hz-mirrorakam.akamaized.net`
 - Xpatch版闪退
     - 换其他版本的Xpatch试试（如用64位版闪退就用32位版）。
+- 支持修改版吗？
+    - 修改版都不能保证兼容，如果测试不兼容，请更换原版客户端。
 - 启动图能不能满屏
     - 在Xpatch支持资源钩子前不打算添加满屏功能。
 - 能不能加个某某某功能？
