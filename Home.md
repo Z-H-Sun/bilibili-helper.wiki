@@ -100,7 +100,7 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
 - 用了插件还能免流吗？
     - 海外番剧不能免流，其他番剧和视频能正常免流。
 - 如何自建CDN
-    - 用Nginx或者Squid反代`upos-hz-mirrorakam.akamaized.net`
+    - 用Nginx或者Squid反代`upos-hz-mirrorakam.akamaized.net`。可以参考[这里](https://github.com/yujincheng08/BiliRoaming/wiki/%E8%87%AA%E5%BB%BA%E5%8F%8D%E4%BB%A3%E7%94%A8%E4%BA%8ECDN%E5%8A%A0%E9%80%9F)。
 - Xpatch版闪退
     - 换其他版本的Xpatch试试（如用64位版闪退就用32位版）。
 - 支持修改版吗？
