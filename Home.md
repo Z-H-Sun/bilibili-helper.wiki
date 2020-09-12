@@ -111,5 +111,5 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
     - 你自己写好发个Pull Request就什么都有了。
 - 发现Bug，怎么解决
     - 提取log，然后在github开个issue。没有log，我复现不了问题的话，也定位不到问题也解决不了问题。
-- 如何抓取log
+- 如何抓取log（日志）
     - 首先请保证模块版本是最新版（至少1.3.3.1以上版本）。日志文件在`/sdcard/Android/data/{包名}/cache/log.txt`。其中包名普通版`tv.danmaku.bili`、概念版`com.bilibili.app.blue`、play版`com.bilibili.app.in`。如果未启用任何功能就闪退，可以直接找到日志文件（如果没有，请先清空客户端数据或者卸载重装）。如果是启用某个功能之后闪退，请启用功能同时勾选“保存日志到文件”，然后重启客户端，闪退后拿到日志。如果是功能失效，没有闪退现象，可以直接勾选“保存日志到文件”，然后重启客户端，复现bug即可获取到相应的日志。
