@@ -99,7 +99,7 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
 - 不支持更换启动屏？
     - 请使用原版客户端6.6.0或以上的版本。
 - 用了插件还能免流吗？
-    - 海外番剧不能免流，其他番剧和视频能正常免流。
+    - 如果有免流卡，可以尝试打开解锁番剧免流的开关。打开后，CDN和强制HTTPS将无法使用（因为使用了就不能免流了）。插件不能保证免流有效，请务必自查流量确保免流有效。
 - 如何自建CDN
     - 用Nginx或者Squid反代`upos-hz-mirrorakam.akamaized.net`。可以参考[这里](https://github.com/yujincheng08/BiliRoaming/wiki/%E8%87%AA%E5%BB%BA%E5%8F%8D%E4%BB%A3%E7%94%A8%E4%BA%8ECDN%E5%8A%A0%E9%80%9F)。
 - Xpatch版闪退
