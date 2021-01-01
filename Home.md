@@ -2,6 +2,7 @@
 - [下载地址](#下载地址)
 - [功能列表](#功能列表)
 - [使用方法](#使用方法)
+- [解析服务器](#解析服务器)
 - [已知bug](#已知bug)
 - [常见问题](#常见问题)
 # 下载地址
@@ -61,11 +62,14 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
 1. 下载安装[EdXposed Manager](https://github.com/ElderDrivers/EdXposedManager/releases/latest)
 1. 重启手机，打开EdXposed Manager，侧边栏的模块中，启用哔哩漫游
 1. 打开哔哩哔哩客户端，即可看到提示【哔哩漫游已激活】。进入【我的】页面，点击【哔哩漫游设置】即可进一步设置其他功能
+# 解析服务器
+看[这里](https://github.com/yujincheng08/BiliRoaming/wiki/%E5%85%AC%E5%85%B1%E8%A7%A3%E6%9E%90%E6%9C%8D%E5%8A%A1%E5%99%A8)
 # 已知Bug
 - [x] ~太极和应用转生可能不能支持6.0+版本，这时候酌情使用Xpatch版~ 太极6.4.0和应用转生6.3.3.1已经修复了这个问题。
 - [x] ~Xpatch版过段时间可能会失效，原因不明，等待修复~ 已修复([WindySha/xposed_module_loader#3](https://github.com/WindySha/xposed_module_loader/pull/3))
 - [x] ~应用转生暂不支持1.2.8及以上版本的模块，等待修复~ 已经支持新版(6.3.3以上)应用转生了
 - [ ] 非root下私信不能用（小概率事件）
+- [ ] Xpatch版不能分享到QQ（无法修复，但是经过测试多分享几次就可以）
 - [ ] 64位的Xpatch可能有闪退或者网络不通情况（原因不明）
 # 常见问题
 - 打开模块显示未激活怎么办？
