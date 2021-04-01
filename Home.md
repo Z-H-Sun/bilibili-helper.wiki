@@ -50,17 +50,16 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
 1. 重启进入系统后，打开Xposed installer，侧边栏的模块设置中，勾选哔哩漫游，然后重启手机。
 1. 打开哔哩哔哩客户端，即可看到提示【哔哩漫游已激活】。进入【我的】页面，点击【哔哩漫游设置】即可进一步设置其他功能
 ### 安卓8及以上用户
-这里默认你的root方式为[Magisk](https://github.com/topjohnwu/Magisk)。有了Magisk，我们可以选择使用太极（阳）或者EdXposed两种方式激活模块。其中太极（阳）较为稳定，兼容性好，功能丰富，但是模块使用限制多且不开源；EdXposed开源且模块使用没有限制，但是稳定性稍差。
+这里默认你的root方式为[Magisk](https://github.com/topjohnwu/Magisk)。有了Magisk，我们可以选择使用太极（阳）或者LSPosed两种方式激活模块。其中太极（阳）较为稳定，兼容性好，功能丰富，但是模块使用限制多且不开源；LSPosed开源且模块使用没有限制。
 #### 使用[太极框架](https://taichi.cool/zh/)（阳）
 1. 下载并且安装太极
 1. 下载[太极Magisk版](https://github.com/taichi-framework/TaiChi-Magisk/releases)，打开Magisk模块管理页面，点击+号刷入下载好的zip包。
 1. 重启手机后，可以看到太极中提示当前为太极阳模式。 点击右下角的圆形图标->添加应用，选择哔哩哔哩
 1. 回到太极首页，点击右下角圆形图标，管理模块，勾选哔哩漫游
 1. 重启手机（可选），然后打开哔哩哔哩客户端，即可看到提示【哔哩漫游已激活】。进入【我的】页面，点击【哔哩漫游设置】即可进一步设置其他功能
-#### 使用[EdXposed](https://github.com/ElderDrivers/EdXposed)
-1. 打开Magisk，进入模块下载页面，下载安装Riru和EdXposed。（SandHook更快，YAHFA更稳定）
-1. 下载安装[EdXposed Manager](https://github.com/ElderDrivers/EdXposedManager/releases/latest)
-1. 重启手机，打开EdXposed Manager，侧边栏的模块中，启用哔哩漫游
+#### 使用[LSPosed](https://github.com/LSPosed/LSPosed)
+1. 打开Magisk，进入模块下载页面，下载安装Riru和LSPosed。
+1. 重启手机，打开LSPosed，模块中启用哔哩漫游，会自动勾选哔哩哔哩作用域。
 1. 打开哔哩哔哩客户端，即可看到提示【哔哩漫游已激活】。进入【我的】页面，点击【哔哩漫游设置】即可进一步设置其他功能
 # 解析服务器
 看[这里](https://github.com/yujincheng08/BiliRoaming/wiki/%E5%85%AC%E5%85%B1%E8%A7%A3%E6%9E%90%E6%9C%8D%E5%8A%A1%E5%99%A8)
@@ -73,7 +72,7 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
 - [ ] 64位的Xpatch可能有闪退或者网络不通情况（原因不明）
 # 常见问题
 - 打开模块显示未激活怎么办？
-    - 请查看上面的[使用方法](#使用方法)。另外模块只能检查太极和EdXposed的启用状态，如果你使用的是应用转生，有可能会显示未激活，只要功能生效就好，不用管这个未激活。
+    - 请查看上面的[使用方法](#使用方法)。另外模块只能检查太极和LSPosed的启用状态，如果你使用的是应用转生，有可能会显示未激活，只要功能生效就好，不用管这个未激活。
 - 看不懂上面的使用方法怎么办？
     - 直接下载Xpatch版安装使用。
 - 没有【我的】页面
