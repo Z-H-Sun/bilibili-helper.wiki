@@ -8,11 +8,12 @@
 # 下载地址
 https://github.com/yujincheng08/BiliRoaming/releases/latest
 
-https://repo.xposed.info/module/me.iacn.biliroaming
+https://modules.lsposed.org/module/me.iacn.biliroaming
 
-https://ww.lanzous.com/b0159j7uh 2333
+https://www.lanzoui.com/b0159j7uh 2333
 
-Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
+Xpatch/LSPatch 版下载地址：https://www.lanzoui.com/b015ll4sb 2333
+
 # 功能列表
 - 解除B站番剧区域限制
 - 港澳台CDN加速
@@ -38,10 +39,13 @@ Xpatch版下载地址：https://wwe.lanzous.com/b015ll4sb 2333
 1. 重启手机（可选），然后打开哔哩哔哩客户端，即可看到提示【哔哩漫游已激活】。进入【我的】页面，点击【哔哩漫游设置】即可进一步设置其他功能
 ### 使用应用转生
 使用方法与应用转生类似，不再赘述。需要注意的是应用转生需要在模块管理页面长按模块设置生效应用列表，不然模块不会生效。
-### 使用[Xpatch](https://github.com/WindySha/Xpatch)
-1. 下载Xpatch版本的哔哩哔哩客户端
+### 使用[Xpatch](https://github.com/WindySha/Xpatch)/[LSPatch](https://github.com/LSPosed/LSPatch)版
+
+如何选择：LSPatch 只支持安卓8.1及以上且更稳定，XPatch 支持更早的安卓版本但不支持安卓12并且小概率会闪退。XPatch 不支持 x86 架构，所以无法在模拟器上使用，而 LSPatch 支持。LSPatch 能通过配置文件支持外部模块从而可以更简单使用新版模块，XPatch 只能重新打包。
+
+1. 下载Xpatch/LSPatch版本的哔哩哔哩客户端
 1. 卸载原版哔哩哔哩客户端。如果已经安装哔哩漫游的，也请卸载
-1. 安装Xpatch版客户端，并且启动 （无需再加到太极或者应用转生里），即可看到提示【哔哩漫游已激活】。进入【我的】页面，点击【哔哩漫游设置】即可进一步设置其他功能
+1. 安装客户端，并且启动 （无需再加到太极或者应用转生里），即可看到提示【哔哩漫游已激活】。进入【我的】页面，点击【哔哩漫游设置】即可进一步设置其他功能
 ## 已root用户
 如果你看不懂下面的步骤，那请你使用非root方式激活。
 ### 安卓7及以下用户
